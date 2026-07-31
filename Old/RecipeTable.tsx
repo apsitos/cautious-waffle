@@ -11,7 +11,7 @@
 // Note: Please google anything you like! Pretend like your working your normal job. Just please refrain from using any generative AI (intentionally)
 
 import React, { useEffect, useState } from 'react'
-import useRecipes from '../src/hooks/useRecipes'
+import useRecipes from './useRecipes'
 import { Recipe } from './Recipe'
 type SortOrder = 'asc' | 'desc'
 

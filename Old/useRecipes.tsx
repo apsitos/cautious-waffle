@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { Recipe } from '../types/Recipe'
+import { Recipe } from './Recipe'
 
 const useRecipes = () => {
   const [recipes, setRecipes] = useState<Recipe[]>([])
