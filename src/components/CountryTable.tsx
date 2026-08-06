@@ -1,7 +1,7 @@
 // Coding Challenge Implementation Requirements
 
 // 1. Populate Table: Integrate the records returned from the `useCountries` hook to fill the table.
-// -- td should contain a recipe.
+// -- td should contain a country.
 // 2. Population Density Formatting: Calculate the population density for each country and display out to two decimal places.
 // 3. Sorting Functionality:
 //    - Users should be able to sort by the `Name (Common)` or the `Population` column.
