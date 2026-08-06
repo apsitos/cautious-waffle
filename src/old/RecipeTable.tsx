@@ -10,49 +10,49 @@
 
 // Note: Please google anything you like! Pretend like your working your normal job. Just please refrain from using any generative AI (intentionally)
 
-import React, { useState } from "react";
-import useRecipes from "../hooks/useRecipes";
+import React, { useState } from 'react'
+import useRecipes from './useRecipes'
 
-type SortOrder = "asc" | "desc";
+type SortOrder = 'asc' | 'desc'
 
 const RecipeTable: React.FC = () => {
-  const { recipes, loading, error } = useRecipes();
-  const [sortField, setSortField] = useState<string | null>(null);
-  const [sortOrder, setSortOrder] = useState<SortOrder>("asc");
+  const { recipes, loading, error } = useRecipes()
+  const [sortField, setSortField] = useState<string | null>(null)
+  const [sortOrder, setSortOrder] = useState<SortOrder>('asc')
 
   const handleSort = (field: string) => {
-    setSortField(field);
+    setSortField(field)
     // TODO: Implement sorting logic
-  };
+  }
 
   if (loading) {
-    return <p>Loading...</p>;
+    return <p>Loading...</p>
   }
 
   if (error) {
-    return <p>Error: {error}</p>;
+    return <p>Error: {error}</p>
   }
 
   return (
-    <div id="recipe-table">
+    <div id='recipe-table'>
       <table>
         <thead>
           <tr>
             <th
-              style={{ cursor: "pointer" }}
-              onClick={() => handleSort("title")}
+              style={{ cursor: 'pointer' }}
+              onClick={() => handleSort('title')}
             >
               Title
-              {sortField === "title" && (sortOrder === "asc" ? "🔺" : "🔻")}
+              {sortField === 'title' && (sortOrder === 'asc' ? '🔺' : '🔻')}
             </th>
             <th>Cuisine</th>
             <th>Course</th>
             <th
-              style={{ cursor: "pointer" }}
-              onClick={() => handleSort("calories")}
+              style={{ cursor: 'pointer' }}
+              onClick={() => handleSort('calories')}
             >
               Calories
-              {sortField === "calories" && (sortOrder === "asc" ? "🔺" : "🔻")}
+              {sortField === 'calories' && (sortOrder === 'asc' ? '🔺' : '🔻')}
             </th>
             <th>Image</th>
           </tr>
@@ -65,8 +65,8 @@ const RecipeTable: React.FC = () => {
             <td>470</td>
             <td>
               <img
-                src="https://plantoeat.s3.amazonaws.com/recipes/16687583/d99596b7acb8758e6d878ada11c36bd83c704cf4-original.jpg?1535321755"
-                alt="California Roll Sushi Bowls"
+                src='https://plantoeat.s3.amazonaws.com/recipes/16687583/d99596b7acb8758e6d878ada11c36bd83c704cf4-original.jpg?1535321755'
+                alt='California Roll Sushi Bowls'
                 width={50}
               />
             </td>
@@ -74,7 +74,7 @@ const RecipeTable: React.FC = () => {
         </tbody>
       </table>
     </div>
-  );
-};
+  )
+}
 
-export default RecipeTable;
+export default RecipeTable
